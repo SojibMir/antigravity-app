@@ -3,9 +3,10 @@ import React from 'react'
 const Home = () => {
   return (
     <div>
-      walcomme to next js app!
+      walcome to next js app homepage.
     </div>
   )
 }
 
 export default Home
+// This is a Next.js app homepage
