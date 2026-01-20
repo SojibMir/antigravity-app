@@ -12,8 +12,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+
 export const metadata: Metadata = {
-  title: "welcome to my App",
+  title: "Mr Bio",
   description: "Chack out my awesome CodeMastery.com for more!",
 };
 
@@ -27,9 +30,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        Nevber
-        {children}
-        Footer
+        <Navbar />
+        <main className="pt-16">
+          {children}
+        </main>
+        <Footer />
       </body>
     </html>
   );
